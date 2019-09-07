@@ -7,6 +7,10 @@ Here in this project we are creating an application which is used to find the ca
 
 The GUI of the application look like this
 
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/login%20page.png)
+
+A user need to register to check the calories of a particular food
+
 
 
  
