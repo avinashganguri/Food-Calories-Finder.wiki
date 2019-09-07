@@ -9,6 +9,16 @@ A nutrition ix API is used to extract the information about calorie of food
 
 ![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/Screenshot%202019-09-06%20at%208.13.35%20PM.png)
 
+Components such as Home, Login, Registration are created
+
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/Screenshot%202019-09-06%20at%2010.02.18%20PM.png)
+
+The local storage for the application
+
+
+
+
+
 The GUI of the application look like this
 
 ![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/login%20page.png)
