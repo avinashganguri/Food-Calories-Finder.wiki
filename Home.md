@@ -11,6 +11,10 @@ The GUI of the application look like this
 
 A user need to register to check the calories of a particular food
 
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/Front%20page.png)
+
+When a user try to login to application it looks like this
+
 
 
  
