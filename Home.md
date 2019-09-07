@@ -19,6 +19,6 @@ When a user try to login to application it looks like this
 
 To know the calorie for a food item we need to search by its name then it generates the calories and weight serving
 
- 
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/calorie.png) 
 
                 
