@@ -1,5 +1,5 @@
 
-                                     ICP3 - FOOD CALORIE FINDER
+                                          FOOD CALORIE FINDER
                                              LAB ID:4-1
 
 
