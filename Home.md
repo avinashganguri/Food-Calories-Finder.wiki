@@ -15,7 +15,9 @@ A user need to register to check the calories of a particular food
 
 When a user try to login to application it looks like this
 
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/login.png)
 
+To know the calorie for a food item we need to search by its name then it generates the calories and weight serving
 
  
 
