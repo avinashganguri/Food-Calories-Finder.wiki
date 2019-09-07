@@ -16,7 +16,7 @@ Components such as Home, Login, Registration are created
 The local storage for the application
 
 
-
+![](https://github.com/avinashganguri/Food-Calories-Finder/blob/master/Screenshot%202019-09-06%20at%209.57.17%20PM.png)
 
 
 The GUI of the application look like this
